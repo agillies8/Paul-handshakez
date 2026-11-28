@@ -1,6 +1,6 @@
 # Hollywood Handshake Index
 
-Every Paul Hollywood handshake on *The Great British Bake Off*, series 1 to series 17 week 9: 67 handshakes across 163 episodes, with the baker, bake, challenge, week, and what happened to them afterwards.
+Every Paul Hollywood handshake on *The Great British Bake Off*, series 1 to series 17: 68 handshakes across 164 episodes, with the baker, bake, challenge, week, and what happened to them afterwards.
 
 ## Run it
 

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "compiled": "2026-11-21",
-  "coverage": "Series 1 (2010) to series 17 week 9 (aired 17 Nov 2026).",
+  "compiled": "2026-11-28",
+  "coverage": "Series 1 (2010) to series 17 (2026), complete.",
   "method": "Handshakes for series 1-16 week 5 come from BuzzFeed's full list (Oct 2025), cross-checked against Wikipedia episode tables; series 16 weeks 6-10 and series 17 come from weekly recaps. Baker bios, air dates and Star Bakers come from Wikipedia. Timestamps and clip links were not reliably findable, so they are left blank; each row has a YouTube search link instead. confidence=high means two or more sources agree; medium means one list source plus a consistent episode table.",
   "sources": [
    "https://www.buzzfeed.com/lukefield/every-paul-hollywood-handshake-gbbo",
@@ -15,7 +15,10 @@
    "https://en.wikipedia.org/wiki/The_Great_British_Bake_Off_series_17",
    "https://www.brewtifulliving.com/culture/great-british-bake-off-2026-bakers",
    "https://www.rte.ie/entertainment/2026/1110/1598761-eighth-baker-leaves-great-british-bake-off/",
-   "https://wheretowatch.tv/tv-news-2/live-who-left-bake-off-in-tonights-semi-final/17/11/"
+   "https://wheretowatch.tv/tv-news-2/live-who-left-bake-off-in-tonights-semi-final/17/11/",
+   "https://uk.news.yahoo.com/great-british-bake-off-sends-212500206.html",
+   "https://uk.news.yahoo.com/great-british-bake-off-2026-214508637.html",
+   "https://www.stylist.co.uk/entertainment/who-won-the-great-british-bake-off-2026/1129268"
   ]
  },
  "handshakes": [
@@ -2278,8 +2281,8 @@
    "baker_age": 22,
    "baker_occupation": "Political economy student",
    "baker_hometown": "Essex",
-   "baker_final_placing": "Still in (series airing)",
-   "baker_won_series": false,
+   "baker_final_placing": "Winner",
+   "baker_won_series": true,
    "star_baker_that_week": false,
    "baker_handshake_number": 1,
    "handshakes_in_episode": 1,
@@ -2333,6 +2336,41 @@
    "id": 67,
    "series": 17,
    "year": 2026,
+   "episode": 6,
+   "episode_theme": "Pastry",
+   "stage": "Heats",
+   "air_date": "2026-10-27",
+   "days_since_series_start": 35,
+   "series_progress_pct": 56,
+   "challenge": "Showstopper",
+   "baker": "Tom Whittaker",
+   "baker_first_name": "Tom",
+   "bake": "Chicken Run-shaped chicken & chorizo pie",
+   "bake_category": "Pastry & Pies",
+   "sweet_or_savoury": "Savoury",
+   "baker_age": 25,
+   "baker_occupation": "Hairdresser",
+   "baker_hometown": "Halifax",
+   "baker_final_placing": "Runner-up",
+   "baker_won_series": false,
+   "star_baker_that_week": true,
+   "baker_handshake_number": 1,
+   "handshakes_in_episode": 1,
+   "co_judge": "Nigella Lawson",
+   "channel": "Channel 4",
+   "hosts": "Noel & Alison",
+   "timestamp_in_episode": "",
+   "youtube_clip_url": "",
+   "youtube_search_url": "https://www.youtube.com/results?search_query=Bake+Off+series+17+Tom+Whittaker+Chicken+Run-shaped+chicken+%26+chorizo+pie+Paul+Hollywood+handshake",
+   "notes": "Free-form pie showstopper. Paul walked out from behind the table to shake hands. Star Baker the same week.",
+   "source_url": "https://uk.news.yahoo.com/great-british-bake-off-sends-212500206.html",
+   "confidence": "high",
+   "baker_total_handshakes": 1
+  },
+  {
+   "id": 68,
+   "series": 17,
+   "year": 2026,
    "episode": 7,
    "episode_theme": "Free From",
    "stage": "Heats",
@@ -2348,7 +2386,7 @@
    "baker_age": 21,
    "baker_occupation": "Law student",
    "baker_hometown": "West Midlands",
-   "baker_final_placing": "Still in (series airing)",
+   "baker_final_placing": "Runner-up",
    "baker_won_series": false,
    "star_baker_that_week": false,
    "baker_handshake_number": 1,
@@ -3804,7 +3842,7 @@
    "theme": "Pastry",
    "air_date": "2026-10-27",
    "star_baker": "Tom",
-   "handshakes": 0
+   "handshakes": 1
   },
   {
    "series": 17,
@@ -3831,6 +3869,15 @@
    "theme": "Pâtisserie",
    "air_date": "2026-11-17",
    "star_baker": "Mo",
+   "handshakes": 0
+  },
+  {
+   "series": 17,
+   "year": 2026,
+   "episode": 10,
+   "theme": "Final",
+   "air_date": "2026-11-24",
+   "star_baker": null,
    "handshakes": 0
   }
  ],
@@ -4001,9 +4048,9 @@
    "channel": "Channel 4",
    "co_judge": "Nigella Lawson",
    "hosts": "Noel & Alison",
-   "winner": null,
-   "episodes_aired": 9,
-   "handshakes": 3
+   "winner": "Moyin Odeniran",
+   "episodes_aired": 10,
+   "handshakes": 4
   }
  ]
 }
